@@ -1,0 +1,12 @@
+{
+ "with und-embedding": {
+  "rmse": 0.06973,
+  "epochs": 17,
+  "rmse_hi": 0.12854113509299672
+ },
+ "no und-embedding": {
+  "rmse": 0.06659,
+  "epochs": 19,
+  "rmse_hi": 0.10607270551766051
+ }
+}

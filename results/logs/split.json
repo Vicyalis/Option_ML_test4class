@@ -1,0 +1,26 @@
+{
+  "source": "panel_full.csv",
+  "sha256": "aa2761b947c4f4f22cfc5a138872c2b1c1263f59e3ea2f5ae7b03e632f3b52ca",
+  "clean_rows": 598843,
+  "split": {
+    "train_end": "2023-12-31",
+    "val_start": "2024-01-01",
+    "val_end": "2024-12-31",
+    "test_start": "2025-01-01"
+  },
+  "counts": {
+    "train": 322915,
+    "val": 77430,
+    "test": 198498
+  },
+  "days": {
+    "train": 2164,
+    "val": 242,
+    "test": 464
+  },
+  "iv_mean": {
+    "train": 0.2463675797036372,
+    "val": 0.2733082784450472,
+    "test": 0.3209854205080152
+  }
+}

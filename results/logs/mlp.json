@@ -1,0 +1,24 @@
+{
+ "seeds": [
+  {
+   "seed": 0,
+   "rmse_val": 0.06983,
+   "epochs": 31,
+   "secs": 14.7
+  },
+  {
+   "seed": 1,
+   "rmse_val": 0.07249,
+   "epochs": 37,
+   "secs": 15.1
+  },
+  {
+   "seed": 2,
+   "rmse_val": 0.06735,
+   "epochs": 19,
+   "secs": 8.2
+  }
+ ],
+ "mean_rmse": 0.06917,
+ "std_rmse": 0.0021
+}
