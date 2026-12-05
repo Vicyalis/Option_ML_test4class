@@ -8,14 +8,14 @@
 
 核心结论：神经网络在拟合精度上只比三次多项式好 7%（0.0639 对 0.0686），但它可以被求二阶导。用全微分算出的 Delta 与教科书 Delta 平均相差 21.6%，这一项在传统理论里恒等于零，因为传统理论假设波动率是常数。
 
-完整推导、代码和结果在 report/期权波动率曲面建模_报告.pdf。
+完整推导、代码和结果在 report/option_iv_surface_report.pdf。
 
 ## 目录
 
 ~~~text
 option-ml-submit/
 ├── report/
-│   └── 期权波动率曲面建模_报告.pdf    正文：推导 + 代码 + 结果
+│   └── option_iv_surface_report.pdf   正文：推导 + 代码 + 结果
 ├── code/                              25 个脚本，按执行顺序编号
 ├── results/
 │   ├── figures/                       五张结果图
@@ -23,7 +23,6 @@ option-ml-submit/
 ├── data/
 │   ├── sample_panel.csv               5,195 行样本（完整数据 87 万行）
 │   └── SCHEMA.md                      字段说明与清洗规则
-├── requirements.txt
 └── README.md
 ~~~
 
